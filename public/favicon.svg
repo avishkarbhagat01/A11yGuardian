@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="A11yGuardian logo">
+  <rect width="64" height="64" rx="18" fill="#0f172a"/>
+  <path d="M32 8c8 0 14 6 14 14 0 8-6 14-14 14s-14-6-14-14c0-8 6-14 14-14z" fill="#2563eb"/>
+  <path d="M32 8c0 10 0 20 0 28 8 0 14 6 14 14 0 6-4 10-10 12l-4 2-4-2c-6-2-10-6-10-12 0-8 6-14 14-14 0-8 0-18 0-28z" fill="#10b981"/>
+  <path d="M23 32h18" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>

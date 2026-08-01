@@ -1,0 +1,38 @@
+{
+  "name": "a11yguardian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A11yGuardian — AI-Powered Accessibility Assistant for Everyone",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@axe-core/react": "^4.10.2",
+    "axe-core": "^4.10.2",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^1.28.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "^22",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "latest",
+    "typescript": "^5",
+    "vitest": "^3.2.0"
+  }
+}
